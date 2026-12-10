@@ -1,0 +1,13 @@
+.signin-page { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; padding: 0 16px 40px;
+  background: radial-gradient(1200px 500px at 50% -10%, var(--seal-soft), transparent 70%), var(--paper); }
+.signin-head { width: min(1120px, 100%); margin: 0 auto; height: 64px; display: flex; align-items: center; }
+.signin-card { align-self: center; justify-self: center; width: min(440px, 100%); background: var(--card); border: 1px solid var(--line);
+  border-radius: 24px; padding: 36px 32px; box-shadow: var(--shadow); display: grid; gap: 16px; justify-items: center; text-align: center; }
+.signin-card h1 { margin: 4px 0 0; font-size: 26px; letter-spacing: -0.02em; line-height: 1.2; }
+.signin-lead { margin: 0; color: var(--ink-2); }
+.google-btn { width: 100%; background: var(--card); border: 1px solid var(--line-2); color: var(--ink); font-weight: 600; min-height: 50px; }
+.google-btn:hover { border-color: var(--ink-2); background: var(--paper-2); }
+.dev-login { display: grid; gap: 6px; width: 100%; }
+.dev-login small { color: var(--muted); }
+.signin-legal { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+.signin-card .notice { width: 100%; text-align: left; margin: 0; }

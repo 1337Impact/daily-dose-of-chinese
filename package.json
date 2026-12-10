@@ -1,0 +1,39 @@
+{
+  "name": "daily-dose-of-chinese",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types --no-warnings tests/unit/*.test.ts",
+    "test:api": "cd backend && uv run --env-file .env pytest -m 'not asr'",
+    "test:asr": "cd backend && uv run --env-file .env pytest -m asr",
+    "test:e2e": "playwright test",
+    "test:e2e:record": "SLOWMO=250 playwright test; node --experimental-strip-types --no-warnings scripts/make-video.ts",
+    "edge:deploy": "node --experimental-strip-types --no-warnings scripts/edge-deploy.ts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run test:api"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

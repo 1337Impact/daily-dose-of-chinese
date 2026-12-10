@@ -1,0 +1,7 @@
+# Vercel only builds the web app; the API and its model stay on the machine that runs them.
+backend
+edge
+docs
+tests
+test-results
+playwright-report

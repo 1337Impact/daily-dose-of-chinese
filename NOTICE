@@ -1,0 +1,29 @@
+Daily Dose of Chinese is an independent open source project. The MIT license in
+LICENSE covers its own code, word list, tests and documentation. It uses, but
+does not include, the third-party work below, each under its own license.
+
+Speech model
+  Qwen3-ASR-0.6B by the Qwen team, Alibaba Cloud. Apache License 2.0.
+  https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+  backend/scripts/get_model.sh downloads it and converts it to OpenVINO INT8 on
+  your machine. The weights are not part of this repository.
+
+Test recordings
+  backend/tests/fixtures/audio/*.wav were synthesised with Kokoro-82M
+  (hexgrad, Apache License 2.0), voice zm_yunxi. They are test data only; the
+  app never plays synthetic speech. See backend/tests/fixtures/README.md.
+
+Fonts
+  Noto Sans and Noto Serif SC, SIL Open Font License 1.1, served by Google Fonts
+  through next/font and the share-card renderer.
+
+Pinyin
+  pypinyin (MIT) supplies tone-numbered readings of what the model heard.
+
+Inspiration
+  The flashcard drill follows a short Instagram reel (a hanzi on screen, say it,
+  then flip). No video, audio, images or text from the reel are included.
+
+Daily Dose of Chinese is not affiliated with Google, Vercel, Cloudflare, Alibaba
+Cloud or the Qwen team. Their names are used only to describe what the app runs
+on.

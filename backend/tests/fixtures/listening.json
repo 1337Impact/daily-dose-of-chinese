@@ -1,0 +1,173 @@
+{
+ "source": "Kokoro-82M (Apache-2.0), voice zm_yunxi, 24 kHz resampled to 16 kHz mono with 250 ms lead-in",
+ "cases": [
+  {
+   "clip": "bu2-ke4-qi5.wav",
+   "said": "不客气",
+   "card": "不客气",
+   "heard": "不客气。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "zhong1-guo2.wav",
+   "said": "中国",
+   "card": "中国",
+   "heard": "中国。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "ye3.wav",
+   "said": "也",
+   "card": "也",
+   "heard": "一。",
+   "verdict": "wrong"
+  },
+  {
+   "clip": "ni3.wav",
+   "said": "你",
+   "card": "你",
+   "heard": "你。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "ni3-hao3.wav",
+   "said": "你好",
+   "card": "你好",
+   "heard": "你好。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "zai4-jian4.wav",
+   "said": "再见",
+   "card": "再见",
+   "heard": "再见。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "ma5.wav",
+   "said": "吗",
+   "card": "吗",
+   "heard": "妈。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "na3-er5.wav",
+   "said": "哪儿",
+   "card": "哪儿",
+   "heard": "那儿。",
+   "verdict": "tone"
+  },
+  {
+   "clip": "xi3-huan5.wav",
+   "said": "喜欢",
+   "card": "喜欢",
+   "heard": "喜欢。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "duo1.wav",
+   "said": "多",
+   "card": "多",
+   "heard": "多。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "nv3-er2.wav",
+   "said": "女儿",
+   "card": "女儿",
+   "heard": "女儿。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "xiang3.wav",
+   "said": "想",
+   "card": "想",
+   "heard": "香。",
+   "verdict": "tone"
+  },
+  {
+   "clip": "dong3.wav",
+   "said": "懂",
+   "card": "懂",
+   "heard": "咚。",
+   "verdict": "tone"
+  },
+  {
+   "clip": "peng2-you5.wav",
+   "said": "朋友",
+   "card": "朋友",
+   "heard": "朋友。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "mei2-guan1-xi5.wav",
+   "said": "没关系",
+   "card": "没关系",
+   "heard": "没关系。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "zhi1-dao5.wav",
+   "said": "知道",
+   "card": "知道",
+   "heard": "直到。",
+   "verdict": "tone"
+  },
+  {
+   "clip": "lao3-shi1.wav",
+   "said": "老师",
+   "card": "老师",
+   "heard": "老师。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "neng2.wav",
+   "said": "能",
+   "card": "能",
+   "heard": "能。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "xie4-xie5.wav",
+   "said": "谢谢",
+   "card": "谢谢",
+   "heard": "谢谢。",
+   "verdict": "correct"
+  },
+  {
+   "clip": "gui4.wav",
+   "said": "贵",
+   "card": "贵",
+   "heard": "归。",
+   "verdict": "tone"
+  },
+  {
+   "clip": "mei2-guan1-xi5.wav",
+   "said": "没关系",
+   "card": "也",
+   "heard": "没关系。",
+   "verdict": "wrong"
+  },
+  {
+   "clip": "ni3-hao3.wav",
+   "said": "你好",
+   "card": "贵",
+   "heard": "你好。",
+   "verdict": "wrong"
+  },
+  {
+   "clip": "xie4-xie5.wav",
+   "said": "谢谢",
+   "card": "能",
+   "heard": "谢谢。",
+   "verdict": "wrong"
+  },
+  {
+   "clip": "zhi1-dao5.wav",
+   "said": "知道",
+   "card": "懂",
+   "heard": "直到。",
+   "verdict": "wrong"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# tests (npm run test:e2e writes these; the curated video and screenshots live in docs/)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# env files: only the examples are committed
+.env*
+!.env.example
+backend/.env*
+!backend/.env.example
+
+# vercel
+.vercel
+
+# python API
+backend/.venv/
+backend/.venv-export/
+backend/models/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# local agent sessions
+.claude/
+
+# machine-specific process manager config
+pm.toml
